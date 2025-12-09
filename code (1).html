@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍴 PROMO SPESIAL: Soes & Macaroni Schotel Homemade</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #ff7f50;
+        }
+
+        header h1 {
+            color: #ff7f50;
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #666;
+            font-style: italic;
+        }
+
+        /* Menu Section */
+        .menu-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            transition: all 0.3s;
+        }
+
+        .menu-item:hover {
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transform: translateY(-2px);
+        }
+
+        .menu-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 8px;
+            margin-right: 20px;
+            overflow: hidden;
+        }
+        
+        .menu-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .menu-details h3 {
+            margin: 0 0 5px 0;
+            color: #388e3c;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #d32f2f;
+            font-size: 1.2em;
+        }
+
+        /* Cart & Form Section */
+        .section-title {
+            color: #ff7f50;
+            border-left: 5px solid #ff7f50;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        .cart-box {
+            background-color: #fff8e1;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px dashed #ffc107;
+        }
+
+        .cart-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .qty-control button {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+            margin: 0 5px;
+            transition: background-color 0.3s;
+        }
+
+        .qty-control button:hover {
+            background-color: #388e3c;
+        }
+
+        .btn-primary {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #ff7f50;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 20px;
+        }
+
+        .btn-primary:hover {
+            background-color: #e65c00;
+            transform: scale(1.02);
+        }
+        
+        .btn-whatsapp {
+            background-color: #25d366;
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #1eac52;
+            transform: scale(1.02);
+        }
+
+        .btn-reset {
+            background-color: #f44336;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        .btn-reset:hover {
+            background-color: #d32f2f;
+            transform: scale(1.02);
+        }
+
+        /* Form Styling */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input[type="text"], 
+        .form-group input[type="number"],
+        .form-group input[type="file"] {
+            width: calc(100% - 22px);
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .payment-info {
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border: 1px solid #90caf9;
+        }
+        
+        .payment-info strong {
+            color: #1565c0;
+        }
+        
+        /* Utility */
+        .text-center {
+            text-align: center;
+        }
+
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            .menu-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            .menu-img {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            .cart-controls {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🍴 PROMO SPESIAL! Kue Soes & Macaroni Schotel Homemade 😋</h1>
+            <p>"Cemilan lezat, bekal sehat, siap diantar ke kelasmu!"</p>
+        </header>
+
+        <h2 class="section-title">🌟 Menu Pilihan Kami</h2>
+
+        <div class="menu-item">
+            <div class="menu-img">
+                <img src="https://media.zcreators.id/crop/0x0:0x0/x/photo/p2/94/2024/02/07/Ilustrasi-kues-soes-403536400.jpg" alt="Gambar Kue Soes Lumer">
+            </div>
+            <div class="menu-details">
+                <h3>Kue Soes Lumer</h3>
+                <p>Kue soes klasik dengan isian vla manis yang lembut dan lumer di mulut.</p>
+                <div class="price">Rp 4.500/buah</div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="menu-img">
+                <img src="https://img.inews.co.id/media/1050/files/inews_new/2022/10/28/Resep_Macaroni_Schotel.jpg" alt="Gambar Macaroni Schotel Premium">
+            </div>
+            <div class="menu-details">
+                <h3>Macaroni Schotel Premium</h3>
+                <p>Macaroni panggang dengan saus keju spesial, daging, dan topping keju meleleh.</p>
+                <div class="price">Rp 5.000/buah</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">🛒 Keranjang Belanja Anda</h2>
+        
+        <div class="cart-box">
+            <p><strong>Total Item: <span id="total-pcs">0</span> pcs</strong> | <strong>Total Harga: <span id="total-harga">Rp 0</span></strong></p>
+
+            <div class="cart-controls">
+                <span>Kue Soes (Rp 4.500):</span>
+                <div class="qty-control">
+                    <button onclick="changeQty('soes', -1)">-</button>
+                    <span id="qty-soes">0</span>
+                    <button onclick="changeQty('soes', 1)">+</button>
+                </div>
+            </div>
+            
+            <div class="cart-controls">
+                <span>Macaroni Schotel (Rp 5.000):</span>
+                <div class="qty-control">
+                    <button onclick="changeQty('macaroni', -1)">-</button>
+                    <span id="qty-macaroni">0</span>
+                    <button onclick="changeQty('macaroni', 1)">+</button>
+                </div>
+            </div>
+            <button class="btn-primary btn-reset" onclick="resetCart()">Reset Keranjang</button>
+        </div>
+        
+        <a href="#form-pembayaran" class="btn-primary">➡️ Lanjutkan ke Pembayaran</a>
+
+        <h2 class="section-title" id="form-pembayaran">📝 Formulir Pemesanan & Pembayaran</h2>
+        <p>Stok terbatas! Isi data di bawah ini untuk konfirmasi pesanan Anda.</p>
+        
+        <form id="orderForm" onsubmit="submitOrder(event)">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Nama Pemesan" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="kelas">Kelas/Ruangan:</label>
+                <input type="text" id="kelas" name="kelas" placeholder="Contoh: XI IPA 2" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="pesanan-detail">Jenis Makanan & Jumlah:</label>
+                <input type="text" id="pesanan-detail" name="pesanan-detail" placeholder="Contoh: 2 Soes, 3 Macaroni" required readonly>
+            </div>
+            
+            <div class="form-group">
+                <label for="total-pcs-form">Jumlah Total Item (pcs):</label>
+                <input type="number" id="total-pcs-form" name="total-pcs-form" placeholder="Contoh: 5 pcs" required readonly>
+            </div>
+
+            <div class="form-group">
+                <label for="total-harga-form">Total Harga (Rp):</label>
+                <input type="text" id="total-harga-form" name="total-harga-form" placeholder="Contoh: Rp 23.500" required readonly>
+            </div>
+
+            <h3 style="color:#ff7f50;">💳 Metode Pembayaran</h3>
+            <div class="payment-info">
+                <p>Transfer ke: <strong>+62-881-8179-955</strong> (A. n. Athallah Frick Handal)</p>
+                <label><input type="radio" name="payment-method" value="Gopay" required> Gopay</label>
+                <label><input type="radio" name="payment-method" value="Dana"> Dana</label>
+                <label><input type="radio" name="payment-method" value="Ovo"> Ovo</label>
+            </div>
+            
+            <div class="form-group" style="margin-top: 20px;">
+                <label for="bukti-transfer">Bukti Transfer:</label>
+                <input type="file" id="bukti-transfer" name="bukti-transfer" accept="image/*" required>
+            </div>
+            
+            <button type="submit" class="btn-primary">✅ PESAN SEKARANG & KIRIM DATA</button>
+        </form>
+
+        <h2 class="section-title">📱 Atau, Pesan Via WhatsApp</h2>
+        <p class="text-center">Tidak mau repot isi form? Pesan langsung via WA!</p>
+        
+        <a href="https://wa.me/6281297235388?text=Halo,%20saya%20mau%20pesan%20makanan!%0ANama:%20%0AKelas:%20%0APesanan:%20%0ATotal%20Harga:%20%0APembayaran%20via:%20" target="_blank" class="btn-primary btn-whatsapp">💬 PESAN VIA WHATSAPP SEKARANG</a>
+        
+        <p class="text-center" style="font-size: 0.9em; margin-top: 15px; color: #999;">
+            *Kontak Pemesanan: +62-812-9723-5388. Pembayaran ke: +62-881-8179-955 (A. n. Athallah Frick Handal).*
+        </p>
+
+    </div>
+
+    <script>
+        const PRICES = {
+            soes: 4500,
+            macaroni: 5000
+        };
+
+        let cart = JSON.parse(localStorage.getItem('cart')) || {
+            soes: 0,
+            macaroni: 0
+        };
+
+        function updateCart() {
+            let totalPcs = cart.soes + cart.macaroni;
+            let totalHarga = (cart.soes * PRICES.soes) + (cart.macaroni * PRICES.macaroni);
+            
+            document.getElementById('qty-soes').innerText = cart.soes;
+            document.getElementById('qty-macaroni').innerText = cart.macaroni;
+            document.getElementById('total-pcs').innerText = totalPcs;
+            document.getElementById('total-harga').innerText = 'Rp ' + totalHarga.toLocaleString('id-ID');
+            
+            document.getElementById('total-pcs-form').value = totalPcs;
+            document.getElementById('total-harga-form').value = 'Rp ' + totalHarga.toLocaleString('id-ID');
+            
+            let detailPesanan = [];
+            if (cart.soes > 0) detailPesanan.push(`${cart.soes} Soes`);
+            if (cart.macaroni > 0) detailPesanan.push(`${cart.macaroni} Macaroni`);
+            document.getElementById('pesanan-detail').value = detailPesanan.join(', ');
+
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        function changeQty(item, change) {
+            cart[item] = Math.max(0, cart[item] + change);
+            updateCart();
+        }
+
+        function resetCart() {
+            cart = { soes: 0, macaroni: 0 };
+            updateCart();
+        }
+
+        function submitOrder(event) {
+            event.preventDefault();
+            let totalPcs = cart.soes + cart.macaroni;
+            
+            if (totalPcs === 0) {
+                alert('Keranjang belanja Anda kosong! Mohon tambahkan item.');
+                return;
+            }
+
+            // Simulasi pengiriman data (ganti dengan fetch ke API/backend)
+            const formData = new FormData(document.getElementById('orderForm'));
+            console.log('Data Pesanan:', Object.fromEntries(formData)); // Untuk debugging
+            
+            alert('Pesanan Anda sedang diproses! Data telah dikirim (simulasi). Silakan kirimkan bukti transfer ke WhatsApp.');
+            
+            // Reset form dan keranjang setelah submit
+            document.getElementById('orderForm').reset();
+            resetCart();
+        }
+
+        document.addEventListener('DOMContentLoaded', updateCart);
+    </script> 
+
+</body>
+</html>
